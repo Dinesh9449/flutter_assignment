@@ -1,0 +1,108 @@
+{
+    "dashboard": {
+        "panditName": "Pandit Iyer",
+        "availableBookings": 142,
+        "activeRituals": 8,
+        "completedBookings": 127,
+        "earnings": 84500,
+        "upcomingRitual": "Abhijit Muhurtha",
+        "ritualTime": "11:45 AM - 12:32 PM"
+    },
+    "upcomingRitual": {
+        "title": "Abhijit Muhurtha",
+        "startTime": "11:45 AM",
+        "endTime": "12:32 PM"
+    },
+    "bookings": [
+        {
+            "id": "BK001",
+            "customerName": "Rajesh Kumar",
+            "phone": "+91 9876543210",
+            "email": "rajesh@gmail.com",
+            "location": "Chennai, Tamil Nadu",
+            "service": "Ganesh Homam",
+            "date": "2026-06-08",
+            "time": "10:00 AM",
+            "attendees": 25,
+            "amount": 46000,
+            "status": "Pending",
+            "specialInstructions": "Please bring required samagri. Parking available.",
+            "otp": "1234"
+        },
+        {
+            "id": "BK002",
+            "customerName": "Priya Devi",
+            "phone": "+91 9876543211",
+            "email": "priya@gmail.com",
+            "location": "Coimbatore, Tamil Nadu",
+            "service": "Satyanarayana Pooja",
+            "date": "2026-06-09",
+            "time": "09:00 AM",
+            "attendees": 15,
+            "amount": 12500,
+            "status": "Confirmed",
+            "specialInstructions": "Need flower arrangements.",
+            "otp": "5678"
+        },
+        {
+            "id": "BK003",
+            "customerName": "Arun Sharma",
+            "phone": "+91 9876543212",
+            "email": "arun@gmail.com",
+            "location": "Bangalore, Karnataka",
+            "service": "Griha Pravesham",
+            "date": "2026-06-10",
+            "time": "08:00 AM",
+            "attendees": 20,
+            "amount": 35000,
+            "status": "Completed",
+            "specialInstructions": "Perform ritual before noon.",
+            "otp": "4321"
+        },
+        {
+            "id": "BK004",
+            "customerName": "Sunita Menon",
+            "phone": "+91 9876543213",
+            "email": "sunita@gmail.com",
+            "location": "Hyderabad, Telangana",
+            "service": "Navagraha Homam",
+            "date": "2026-06-12",
+            "time": "07:30 AM",
+            "attendees": 30,
+            "amount": 28000,
+            "status": "Pending",
+            "specialInstructions": "Need additional seating.",
+            "otp": "9876"
+        },
+        {
+            "id": "BK005",
+            "customerName": "Vijay Rajan",
+            "phone": "+91 9876543214",
+            "email": "vijay@gmail.com",
+            "location": "Madurai, Tamil Nadu",
+            "service": "Rudra Homam",
+            "date": "2026-06-14",
+            "time": "06:00 AM",
+            "attendees": 40,
+            "amount": 55000,
+            "status": "Confirmed",
+            "specialInstructions": "Special prasadam arrangement required.",
+            "otp": "2468"
+        },
+        {
+            "id": "BK006",
+            "customerName": "Kavitha Nair",
+            "phone": "+91 9876543215",
+            "email": "kavitha@gmail.com",
+            "location": "Kochi, Kerala",
+            "service": "Lakshmi Pooja",
+            "date": "2026-06-15",
+            "time": "05:30 PM",
+            "attendees": 10,
+            "amount": 8500,
+            "status": "Completed",
+            "specialInstructions": "Bring extra lamps.",
+            "otp": "1357"
+        }
+    ]
+}
